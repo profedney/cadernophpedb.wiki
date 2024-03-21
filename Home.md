@@ -39,6 +39,24 @@ Agora, vamos criar um arquivo PHP básico utilizando o editor de código VSCode.
   
 ## 4. Criar um arquivo básico HTML:5
 
+```
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Primeira Página PHP</title>
+</head>
+<body>
+    <h1>Olá Mundo!</h1>
+    <?php
+        echo "Esta é uma página PHP!";
+    ?>
+</body>
+</html>
+
+```
+
 Dentro do arquivo `index.php`, vamos criar a estrutura básica de um documento HTML. Siga os passos abaixo:
 
 
