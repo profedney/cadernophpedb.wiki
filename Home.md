@@ -5,6 +5,7 @@ Neste tutorial vamos ensinar a criar sua primeira pagina PHP.
 
 * Tópicos:
 * Baixar e Instalar o XAMPP
+
 Precisamos baixar o instalador do site: https://www.apachefriends.org/pt_br/index.html
 
 * Rodar o Apache e o MySQL
