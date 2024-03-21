@@ -49,9 +49,7 @@ Agora, vamos criar um arquivo PHP básico utilizando o editor de código VSCode.
 </head>
 <body>
     <h1>Olá Mundo!</h1>
-    <?php
-        echo "Esta é uma página PHP!";
-    ?>
+    
 </body>
 </html>
 
