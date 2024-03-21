@@ -64,6 +64,8 @@ Dentro do arquivo `index.php`, vamos criar a estrutura básica de um documento H
 ## 5. Inserir a tag PHP
 Agora, vamos inserir uma tag PHP no arquivo index.php para exibir uma mensagem na página. Siga os passos abaixo:
 
+`<?php  ?>`
+
 ## 6. Inserir o comando ECHO
 Por fim, inserimos o comando echo dentro da tag PHP para exibir a mensagem na página.
 
