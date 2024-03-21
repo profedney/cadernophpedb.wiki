@@ -54,4 +54,7 @@ Dentro do arquivo `index.php`, vamos criar a estrutura básica de um documento H
 </body>
 </html>
 
+5. Inserir a tag PHP
+Agora, vamos inserir uma tag PHP no arquivo index.php para exibir uma mensagem na página. Siga os passos abaixo:
+
 
