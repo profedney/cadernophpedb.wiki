@@ -1,17 +1,57 @@
 # Caderno PHP e banco de dados do prof Edney
 
-## Tutoria 1: Olá mundo php
-Neste tutorial vamos ensinar a criar sua primeira pagina PHP.
+# Tutoria 1: Olá Mundo PHP
 
-* Tópicos:
-* Baixar e Instalar o XAMPP
+Neste tutorial, vamos ensinar como criar sua primeira página PHP, passo a passo.
 
-Precisamos baixar o instalador do site: https://www.apachefriends.org/pt_br/index.html
+## Tópicos:
 
-* Rodar o Apache e o MySQL
-* Criar arquivo index.php no VSCode
-* Criar um arquivo básico HTML:5
-* inserir a tag PHP
-* inserir comando ECHO
+1. [Baixar e Instalar o XAMPP](#1-baixar-e-instalar-o-xampp)
+2. [Rodar o Apache e o MySQL](#2-rodar-o-apache-e-o-mysql)
+3. [Criar arquivo index.php no VSCode](#3-criar-arquivo-indexphp-no-vscode)
+4. [Criar um arquivo básico HTML:5](#4-criar-um-arquivo-b%C3%A1sico-html5)
+5. [Inserir a tag PHP](#5-inserir-a-tag-php)
+6. [Inserir o comando ECHO](#6-inserir-o-comando-echo)
+
+---
+
+## 1. Baixar e Instalar o XAMPP
+
+Para começar, é necessário baixar o XAMPP, que é um pacote de software livre que contém o servidor Apache, MySQL, PHP e Perl. Siga os passos abaixo:
+
+- Acesse o site oficial do XAMPP: [https://www.apachefriends.org/pt_br/index.html](https://www.apachefriends.org/pt_br/index.html)
+- Baixe o instalador compatível com o seu sistema operacional.
+- Execute o instalador e siga as instruções na tela para concluir a instalação.
+
+## 2. Rodar o Apache e o MySQL
+
+Após a instalação do XAMPP, é necessário iniciar os serviços do Apache e MySQL. Siga os passos abaixo:
+
+- Abra o painel de controle do XAMPP.
+- Clique nos botões "Start" ou "Iniciar" ao lado do Apache e MySQL para iniciar os serviços.
+
+## 3. Criar arquivo index.php no VSCode
+
+Agora, vamos criar um arquivo PHP básico utilizando o editor de código VSCode. Siga os passos abaixo:
+
+- Abra o VSCode.
+- Crie um novo arquivo e salve-o como `index.php` na pasta `htdocs`, dentro da pasta de instalação do XAMPP (geralmente localizada em `C:\xampp\htdocs` no Windows ou `/Applications/XAMPP/htdocs` no macOS).
+  
+## 4. Criar um arquivo básico HTML:5
+
+Dentro do arquivo `index.php`, vamos criar a estrutura básica de um documento HTML. Siga os passos abaixo:
+
+```html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Primeira Página PHP</title>
+</head>
+<body>
+    <h1>Olá Mundo!</h1>
+</body>
+</html>
 
 
