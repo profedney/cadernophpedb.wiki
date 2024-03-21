@@ -64,4 +64,9 @@ Dentro do arquivo `index.php`, vamos criar a estrutura básica de um documento H
 ## 5. Inserir a tag PHP
 Agora, vamos inserir uma tag PHP no arquivo index.php para exibir uma mensagem na página. Siga os passos abaixo:
 
+## 6. Inserir o comando ECHO
+Por fim, inserimos o comando echo dentro da tag PHP para exibir a mensagem na página.
+
+Agora você criou sua primeira página PHP! Você pode acessá-la abrindo um navegador da web e digitando http://localhost/index.php na barra de endereços. Espero que este tutorial tenha sido útil para você começar a explorar o mundo da programação PHP.
+
 
