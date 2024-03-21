@@ -41,18 +41,9 @@ Agora, vamos criar um arquivo PHP básico utilizando o editor de código VSCode.
 
 Dentro do arquivo `index.php`, vamos criar a estrutura básica de um documento HTML. Siga os passos abaixo:
 
-```html
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha Primeira Página PHP</title>
-</head>
-<body>
-    <h1>Olá Mundo!</h1>
-</body>
-</html>
+
+
+
 
 ## 5. Inserir a tag PHP
 Agora, vamos inserir uma tag PHP no arquivo index.php para exibir uma mensagem na página. Siga os passos abaixo:
