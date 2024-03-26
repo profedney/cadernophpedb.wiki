@@ -91,7 +91,7 @@ Por fim, inserimos o comando echo dentro da tag PHP para exibir a mensagem na p�
 
 Agora você criou sua primeira página PHP! Você pode acessá-la abrindo um navegador da web e digitando http://localhost/index.php na barra de endereços. Espero que este tutorial tenha sido útil para você começar a explorar o mundo da programação PHP.
 
-# Tutoria 2 - Conexão com Banco de Dados MySQL em PHP
+# Tutorial 2 - Conexão com Banco de Dados MySQL em PHP
 
 Neste tutorial, você aprenderá como estabelecer uma conexão com um banco de dados MySQL usando PHP. Este é um passo essencial ao desenvolver aplicativos da web que exigem acesso a dados armazenados em um banco de dados.
 
