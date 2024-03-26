@@ -124,8 +124,7 @@ CREATE TABLE alunos (
 3. Escreva o código PHP para conexão
 Agora, vamos escrever o código PHP para conectar-se ao banco de dados. Você pode usar o seguinte código como ponto de partida:
 
-php
-Copy code
+```
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -152,6 +151,9 @@ Copy code
     ?>
 </body>
 </html>
+
+```
+
 Substitua "seu_usuario" e "sua_senha" pelos valores corretos do seu banco de dados.
 
 4. Teste a conexão
