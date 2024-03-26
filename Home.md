@@ -99,14 +99,14 @@ Pré-requisitos
 Um servidor web local ou remoto configurado com PHP e MySQL.
 Conhecimento básico de SQL e PHP.
 Passos:
-1. Crie um banco de dados MySQL
+## 1. Crie um banco de dados MySQL
 Se você já tem um banco de dados MySQL configurado, pode pular para o próximo passo. Caso contrário, você pode criar um banco de dados usando uma ferramenta como o phpMyAdmin ou executando comandos SQL diretamente no MySQL.
 
 ```
 CREATE DATABASE escola;
 ```
 
-2. Crie uma tabela (opcional)
+## 2. Crie uma tabela (opcional)
 Se desejar, você pode criar uma tabela no banco de dados para testar a conexão. Aqui está um exemplo simples de como criar uma tabela:
 
 ```
@@ -121,7 +121,7 @@ CREATE TABLE alunos (
 
 ```
 
-3. Escreva o código PHP para conexão
+## 3. Escreva o código PHP para conexão
 Agora, vamos escrever o código PHP para conectar-se ao banco de dados. Você pode usar o seguinte código como ponto de partida:
 
 ```
@@ -156,7 +156,7 @@ Agora, vamos escrever o código PHP para conectar-se ao banco de dados. Você po
 
 Substitua "seu_usuario" e "sua_senha" pelos valores corretos do seu banco de dados.
 
-4. Teste a conexão
+## 4. Teste a conexão
 Salve este código em um arquivo com extensão .php e coloque-o em seu servidor web. Acesse o arquivo em um navegador e você verá uma mensagem indicando se a conexão foi bem-sucedida ou não.
 
 Conclusão
