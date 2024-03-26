@@ -102,6 +102,8 @@ Passos:
 ## 1. Crie um banco de dados MySQL
 Se você já tem um banco de dados MySQL configurado, pode pular para o próximo passo. Caso contrário, você pode criar um banco de dados usando uma ferramenta como o phpMyAdmin ou executando comandos SQL diretamente no MySQL.
 
+Tabela Agenda no banco de dados escola: https://github.com/profedney/cadernophpedb/blob/main/agenda.sql
+
 ```
 CREATE DATABASE escola;
 ```
