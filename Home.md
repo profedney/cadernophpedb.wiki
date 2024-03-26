@@ -156,6 +156,8 @@ Agora, vamos escrever o código PHP para conectar-se ao banco de dados. Você po
 
 ```
 
+Arquivo de exemplo: https://github.com/profedney/cadernophpedb/blob/main/index.php
+
 Substitua "seu_usuario" e "sua_senha" pelos valores corretos do seu banco de dados.
 
 ## 4. Teste a conexão
