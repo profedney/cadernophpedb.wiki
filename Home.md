@@ -91,7 +91,74 @@ Por fim, inserimos o comando echo dentro da tag PHP para exibir a mensagem na p�
 
 Agora você criou sua primeira página PHP! Você pode acessá-la abrindo um navegador da web e digitando http://localhost/index.php na barra de endereços. Espero que este tutorial tenha sido útil para você começar a explorar o mundo da programação PHP.
 
-# Tutoria 2 - Como criar uma conexão entre o banco de dados mysql e uma pagina php
+# Tutoria 2 - Conexão com Banco de Dados MySQL em PHP
+
+Neste tutorial, você aprenderá como estabelecer uma conexão com um banco de dados MySQL usando PHP. Este é um passo essencial ao desenvolver aplicativos da web que exigem acesso a dados armazenados em um banco de dados.
+
+Pré-requisitos
+Um servidor web local ou remoto configurado com PHP e MySQL.
+Conhecimento básico de SQL e PHP.
+Passos:
+1. Crie um banco de dados MySQL
+Se você já tem um banco de dados MySQL configurado, pode pular para o próximo passo. Caso contrário, você pode criar um banco de dados usando uma ferramenta como o phpMyAdmin ou executando comandos SQL diretamente no MySQL.
+
+```
+CREATE DATABASE escola;
+```
+
+2. Crie uma tabela (opcional)
+Se desejar, você pode criar uma tabela no banco de dados para testar a conexão. Aqui está um exemplo simples de como criar uma tabela:
+
+```
+USE escola;
+
+CREATE TABLE alunos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100),
+    idade INT,
+    curso VARCHAR(100)
+);
+
+```
+
+3. Escreva o código PHP para conexão
+Agora, vamos escrever o código PHP para conectar-se ao banco de dados. Você pode usar o seguinte código como ponto de partida:
+
+php
+Copy code
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexão com Banco de Dados</title>
+</head>
+<body>
+    <?php
+    // Variáveis de conexão
+    $servidor = "localhost";
+    $usuario = "seu_usuario"; // Substitua pelo nome de usuário do seu banco de dados
+    $senha = "sua_senha"; // Substitua pela senha do seu banco de dados
+    $nomedb = "escola";
+
+    // Conexão
+    $conn = new mysqli($servidor, $usuario, $senha, $nomedb);
+
+    // Checa conexão
+    if ($conn->connect_error) {
+        die("Conexão falhou: " . $conn->connect_error);
+    }
+    echo "Conectado ao banco de dados" . "<br>";
+    ?>
+</body>
+</html>
+Substitua "seu_usuario" e "sua_senha" pelos valores corretos do seu banco de dados.
+
+4. Teste a conexão
+Salve este código em um arquivo com extensão .php e coloque-o em seu servidor web. Acesse o arquivo em um navegador e você verá uma mensagem indicando se a conexão foi bem-sucedida ou não.
+
+Conclusão
+Neste tutorial, você aprendeu como criar uma conexão entre uma página PHP e um banco de dados MySQL. Esta é uma habilidade fundamental para desenvolver aplicativos da web que interagem com dados armazenados em um banco de dados. Experimente expandir este tutorial adicionando operações de consulta, inserção, atualização e exclusão para manipular dados no banco de dados.
 
 
 
