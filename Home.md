@@ -168,13 +168,18 @@ Neste tutorial, você aprendeu como criar uma conexão entre uma página PHP e u
 
 ## Tutorial 3 - Fazendo uma consulta (Ler) no banco de dados mysql
 
-### 1 - Para criar uma consulta no banco de dados MySQL usando PHP, você precisa seguir alguns passos básicos. Aqui está um tutorial simples:
+### 1 - Para criar uma consulta no banco de dados MySQL usando PHP, 
+
+você precisa seguir alguns passos básicos. Aqui está um tutorial simples:
 
 * Veja se ja existe o banco de dados, caso contrario crie um seguindo as orientações do tutorial 1 e 2
 * Verifique a existencia de uma tabela para fazer a consulta
 
 
-### 2 - Conexão com o banco de dados: Crie um arquivo chamado conecta.php para lidar com a conexão ao banco de dados. Aqui está um exemplo de como você pode fazer isso:
+### 2 - Conexão com o banco de dados: 
+
+Crie um arquivo chamado conecta.php para lidar com a conexão ao banco de dados. Aqui está um exemplo de como você pode fazer isso:
+
 
 ```
 <?php
@@ -193,7 +198,9 @@ if ($conn->connect_error) {
 ?>
 
 ```
-Consulta ao banco de dados: Agora, vamos criar um arquivo PHP para executar a consulta e exibir os resultados. Você já tem o esboço disso no arquivo que você compartilhou. Aqui está o código completo:
+### 3 - Consulta ao banco de dados: 
+
+Agora, vamos criar um arquivo PHP para executar a consulta e exibir os resultados. Você já tem o esboço disso no arquivo que você compartilhou. Aqui está o código completo:
 
 ```
 <!DOCTYPE html>
