@@ -168,6 +168,69 @@ Neste tutorial, você aprendeu como criar uma conexão entre uma página PHP e u
 
 ## Tutorial 3 - Fazendo uma consulta (Ler) no banco de dados mysql
 
+### 1 - Para criar uma consulta no banco de dados MySQL usando PHP, você precisa seguir alguns passos básicos. Aqui está um tutorial simples:
+
+* Veja se ja existe o banco de dados, caso contrario crie um seguindo as orientações do tutorial 1 e 2
+* Verifique a existencia de uma tabela para fazer a consulta
+
+
+### 2 - Conexão com o banco de dados: Crie um arquivo chamado conecta.php para lidar com a conexão ao banco de dados. Aqui está um exemplo de como você pode fazer isso:
+
+```
+<?php
+$servername = "localhost"; // ou o endereço do servidor onde está o MySQL
+$username = "seu_usuario";
+$password = "sua_senha";
+$dbname = "nome_do_seu_banco_de_dados";
+
+// Cria a conexão
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+// Verifica a conexão
+if ($conn->connect_error) {
+    die("Conexão falhou: " . $conn->connect_error);
+}
+?>
+
+```
+Consulta ao banco de dados: Agora, vamos criar um arquivo PHP para executar a consulta e exibir os resultados. Você já tem o esboço disso no arquivo que você compartilhou. Aqui está o código completo:
+
+```
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexão com banco de Dados</title>
+</head>
+<body>
+    <?php
+    // Teste do PHP
+    echo "PHP funcionando!<br>";
+
+    // Inclui o arquivo de conexão
+    include 'conecta.php';
+
+    // Consulta ao banco de dados
+    $sql = "SELECT * FROM agenda";
+    $result = $conn->query($sql);
+
+    if ($result->num_rows > 0) {
+        // Exibe os dados de cada linha
+        while ($row = $result->fetch_assoc()) {
+            echo "ID: " . $row["id"] . " - Nome: " . $row["nome"] . " " . $row["sobrenome"] . "<br>";
+        }
+    } else {
+        echo "0 resultados";
+    }
+    $conn->close(); // Fecha a conexão
+    ?>
+</body>
+</html>
+
+```
+Agora, quando você acessar esse arquivo em um navegador da web, ele deverá exibir os dados da tabela "agenda" do seu banco de dados MySQL. Certifique-se de ajustar as credenciais de conexão no arquivo conecta.php conforme necessário.
+
 
 
 
