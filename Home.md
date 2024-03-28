@@ -183,18 +183,19 @@ Crie um arquivo chamado conecta.php para lidar com a conexão ao banco de dados.
 
 ```
 <?php
-$servername = "localhost"; // ou o endereço do servidor onde está o MySQL
-$username = "seu_usuario";
-$password = "sua_senha";
-$dbname = "nome_do_seu_banco_de_dados";
-
-// Cria a conexão
-$conn = new mysqli($servername, $username, $password, $dbname);
-
-// Verifica a conexão
-if ($conn->connect_error) {
-    die("Conexão falhou: " . $conn->connect_error);
+//variaveis de conexão
+$servidor="localhost";
+$usuario="escola";
+$senha="123";
+$nomedb="escola";
+//conexão
+$conn= new mysqli($servidor, $usuario, $senha, $nomedb);
+//checa conexão
+if ($conn->connect_error){
+    die("Conexao falhou: " . $conn->connect_error);
 }
+echo"Conectado ao banco de dados"."<br>";
+
 ?>
 
 ```
