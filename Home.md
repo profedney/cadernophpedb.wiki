@@ -258,7 +258,15 @@ Para criar um banco de dados chamado escola2 use o comando abaixo:
 
 `CREATE DATABASE escola2;`
 
-### 3 - 
+### 3 - Criar tabela agenda
+
+Para criar a tabela agenda no banco de dados use o comando baixo:
+
+```
+USE escola2;
+CREATE TABLE agenda (id INT AUTO_INCREMENT PRIMARY KEY, nome VARCHAR(50), telefone VARCHAR(20));
+
+```
 
 
 
