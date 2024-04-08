@@ -240,11 +240,23 @@ Agora, vamos criar um arquivo PHP para executar a consulta e exibir os resultado
 Agora, quando você acessar esse arquivo em um navegador da web, ele deverá exibir os dados da tabela "agenda" do seu banco de dados MySQL. Certifique-se de ajustar as credenciais de conexão no arquivo conecta.php conforme necessário.
 
 ## Tutorial 4 - Revisão Banco Dados
-Passo 1 - verifique se o servidor MySql está instalado e rodando.
-Caso contrario poderá usar o XAMPP para fazer os testes. Baixe e instale o XAMPP
-digite no navegador: http:localhost/
-Selecione no menu phpmyadmin
-clique em SQL para executar as instruções SQL
+
+### 1 - Verifique se o servidor MySql está instalado e rodando.
+
+Veja se o MYSQL está rodando, caso contrario poderá usar o XAMPP para fazer os testes. 
+* Baixe e instale o XAMPP
+* Digite no navegador: http:localhost/
+* Selecione no menu phpmyadmin
+* Clique em SQL para executar as instruções SQL
+
+### 2 - Criar banco de dados
+
+Para criar um banco de dados chamado escola2 use o comando abaixo:
+
+`CREATE DATABASE escola2;`
+
+### 3 - 
+
 
 
 
