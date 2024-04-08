@@ -239,6 +239,10 @@ Agora, vamos criar um arquivo PHP para executar a consulta e exibir os resultado
 ```
 Agora, quando você acessar esse arquivo em um navegador da web, ele deverá exibir os dados da tabela "agenda" do seu banco de dados MySQL. Certifique-se de ajustar as credenciais de conexão no arquivo conecta.php conforme necessário.
 
+## Tutorial 4 - Revisão Banco Dados
+Passo 1 - Criar um banco de Dados chamado escola2:
+Para criar um banco de dados
+
 
 
 
