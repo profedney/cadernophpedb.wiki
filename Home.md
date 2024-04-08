@@ -245,7 +245,10 @@ Agora, quando você acessar esse arquivo em um navegador da web, ele deverá exi
 
 Veja se o MYSQL está rodando, caso contrario poderá usar o XAMPP para fazer os testes. 
 * Baixe e instale o XAMPP
-* Digite no navegador: http:localhost/
+* Digite no navegador: 
+
+`http://localhost/`
+
 * Selecione no menu phpmyadmin
 * Clique em SQL para executar as instruções SQL
 
