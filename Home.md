@@ -267,6 +267,18 @@ USE escola2;
 CREATE TABLE agenda (id INT AUTO_INCREMENT PRIMARY KEY, nome VARCHAR(50), telefone VARCHAR(20));
 
 ```
+### 4 - Inserindo dados na tabela
+
+Podemos inserir todos os 3 dados na tabela simultaneamente, para isso separamos cada registro por uma virgula, como no exemplo abaixo:
+
+```
+
+INSERT INTO agenda (nome, telefone) 
+VALUES ('Fulano','123456789'),
+('Ciclano','234567891'),
+('Beltrano de tal', '345678912');
+
+```
 
 
 
