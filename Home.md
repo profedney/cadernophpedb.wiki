@@ -2,16 +2,7 @@
 
 # Tutoria 1: Olá Mundo PHP
 
-Neste tutorial, vamos ensinar como criar sua primeira página PHP, passo a passo.
 
-## Tópicos:
-
-1. [Baixar e Instalar o XAMPP](#1-baixar-e-instalar-o-xampp)
-2. [Rodar o Apache e o MySQL](#2-rodar-o-apache-e-o-mysql)
-3. [Criar arquivo index.php no VSCode](#3-criar-arquivo-indexphp-no-vscode)
-4. [Criar um arquivo básico HTML:5](#4-criar-um-arquivo-b%C3%A1sico-html5)
-5. [Inserir a tag PHP](#5-inserir-a-tag-php)
-6. [Inserir o comando ECHO](#6-inserir-o-comando-echo)
 
 ---
 
