@@ -167,7 +167,7 @@ Salve este código em um arquivo com extensão .php e coloque-o em seu servidor 
 Conclusão
 Neste tutorial, você aprendeu como criar uma conexão entre uma página PHP e um banco de dados MySQL. Esta é uma habilidade fundamental para desenvolver aplicativos da web que interagem com dados armazenados em um banco de dados. Experimente expandir este tutorial adicionando operações de consulta, inserção, atualização e exclusão para manipular dados no banco de dados.
 
-## Tutorial 3 - Fazendo uma consulta (Ler) no banco de dados mysql
+## Tutorial 3: Fazendo uma Consulta Ler no Banco de Dados MySQL
 
 ### 1 - Para criar uma consulta no banco de dados MySQL usando PHP, 
 
