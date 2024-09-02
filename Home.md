@@ -5,8 +5,9 @@
 - [Tutorial 1: Olá Mundo PHP](#tutorial-1-ola-mundo-php)
 - [Tutorial 2: Conexão com Banco de Dados MySQL em PHP](#tutorial-2-conexao-com-banco-de-dados-mysql-em-php)
 - [Tutorial 3: Fazendo uma Consulta (Ler) no Banco de Dados MySQL](#tutorial-3-fazendo-uma-consulta-ler-no-banco-de-dados-mysql)
-- [Tutorial 4: Revisão Banco de Dados](#tutorial-4-revisao-banco-dados)
+- [Tutorial 4: Revisão Banco de Dados](#tutorial-4-revisao-banco-de-dados)
 - [Tutorial 5: Criando uma Urna Digital com PHP e MySQL](#tutorial-5-criando-uma-urna-digital-com-php-e-mysql)
+
 
 
 # Tutoria 1: Olá Mundo PHP
