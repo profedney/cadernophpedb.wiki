@@ -2,10 +2,10 @@
 
 ## Tutoriais
 
-- [Tutorial 1: Olá Mundo PHP](#tutorial-1-ola-mundo-php)
+- [Tutorial 1: Ola Mundo PHP](#tutorial-1-ola-mundo-php)
 - [Tutorial 2: Conexão com Banco de Dados MySQL em PHP](#tutorial-2-conexao-com-banco-de-dados-mysql-em-php)
-- [Tutorial 3: Fazendo uma Consulta (Ler) no Banco de Dados MySQL](#tutorial-3-fazendo-uma-consulta-ler-no-banco-de-dados-mysql)
-- [Tutorial 4: Revisão Banco de Dados](#tutorial-4-revisao-banco-de-dados)
+- [Tutorial 3: Fazendo uma Consulta Ler no Banco de Dados MySQL](#tutorial-3-fazendo-uma-consulta-ler-no-banco-de-dados-mysql)
+- [Tutorial 4: Revisao Banco de Dados](#tutorial-4-revisao-banco-de-dados)
 - [Tutorial 5: Criando uma Urna Digital com PHP e MySQL](#tutorial-5-criando-uma-urna-digital-com-php-e-mysql)
 
 
@@ -240,7 +240,7 @@ Agora, vamos criar um arquivo PHP para executar a consulta e exibir os resultado
 ```
 Agora, quando você acessar esse arquivo em um navegador da web, ele deverá exibir os dados da tabela "agenda" do seu banco de dados MySQL. Certifique-se de ajustar as credenciais de conexão no arquivo conecta.php conforme necessário.
 
-## Tutorial 4 - Revisão Banco Dados
+## Tutorial 4: Revisao Banco de Dados
 
 ### 1 - Verifique se o servidor MySql está instalado e rodando.
 
