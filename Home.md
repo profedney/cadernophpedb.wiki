@@ -3,7 +3,7 @@
 ## Tutoriais
 
 - [Tutorial 1: Ola Mundo PHP](#tutorial-1-ola-mundo-php)
-- [Tutorial 2: Conexão com Banco de Dados MySQL em PHP](#tutorial-2-conexao-com-banco-de-dados-mysql-em-php)
+- [Tutorial 2: Conexao com Banco de Dados MySQL em PHP](#tutorial-2-conexao-com-banco-de-dados-mysql-em-php)
 - [Tutorial 3: Fazendo uma Consulta Ler no Banco de Dados MySQL](#tutorial-3-fazendo-uma-consulta-ler-no-banco-de-dados-mysql)
 - [Tutorial 4: Revisao Banco de Dados](#tutorial-4-revisao-banco-de-dados)
 - [Tutorial 5: Criando uma Urna Digital com PHP e MySQL](#tutorial-5-criando-uma-urna-digital-com-php-e-mysql)
@@ -92,7 +92,7 @@ Por fim, inserimos o comando echo dentro da tag PHP para exibir a mensagem na p�
 
 Agora você criou sua primeira página PHP! Você pode acessá-la abrindo um navegador da web e digitando http://localhost/index.php na barra de endereços. Espero que este tutorial tenha sido útil para você começar a explorar o mundo da programação PHP.
 
-# Tutorial 2: Conexão com Banco de Dados MySQL em PHP
+# Tutorial 2: Conexao com Banco de Dados MySQL em PHP
 
 Neste tutorial, você aprenderá como estabelecer uma conexão com um banco de dados MySQL usando PHP. Este é um passo essencial ao desenvolver aplicativos da web que exigem acesso a dados armazenados em um banco de dados.
 
