@@ -281,6 +281,66 @@ VALUES ('Fulano','123456789'),
 ```
 
 
+# Tutorial: Criando uma Urna Digital com PHP e MySQL
+
+## 1. Criação do Banco de Dados
+
+Para começar, você deve criar um banco de dados chamado `eleicao` no MySQL. Execute o seguinte comando:
+
+```sql
+CREATE DATABASE eleicao;
+```
+
+## 2. Criação da Tabela de Votos
+
+Depois de criar o banco de dados, selecione-o e crie a tabela `voto` com a estrutura desejada:
+
+```sql
+USE eleicao;
+
+CREATE TABLE voto (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    candidato VARCHAR(50),
+    data_voto TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
+
+Aqui está a explicação das colunas:
+- `id`: Identificador único para cada voto, configurado para auto incremento.
+- `candidato`: Nome do candidato em formato de texto.
+- `data_voto`: Data e hora em que o voto foi registrado, com valor padrão para o momento atual.
+
+## 3. Inserção de Votos
+
+Para inserir um voto na tabela, utilize o seguinte comando SQL:
+
+```sql
+INSERT INTO voto (candidato) VALUES ('Candidato X');
+```
+
+Se o voto for para um candidato nulo, você pode usar:
+
+```sql
+INSERT INTO voto (candidato) VALUES (nulo);
+```
+
+## 4. Consulta de Votos
+
+Para consultar a quantidade de votos recebidos por cada candidato, execute:
+
+```sql
+SELECT candidato, COUNT(*) AS total_votos
+FROM voto
+GROUP BY candidato;
+```
+
+Isso exibirá a lista de candidatos junto com a contagem total de votos recebidos por cada um.
+
+---
+
+
+
+
 
 
 
